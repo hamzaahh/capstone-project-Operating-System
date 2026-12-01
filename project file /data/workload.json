@@ -1,0 +1,56 @@
+{
+  "cpu": {
+    "quantum": 3,
+    "processes": [
+      {"pid": "P1", "arrival": 0, "burst": 8, "priority": 3},
+      {"pid": "P2", "arrival": 1, "burst": 4, "priority": 1},
+      {"pid": "P3", "arrival": 2, "burst": 9, "priority": 4},
+      {"pid": "P4", "arrival": 3, "burst": 5, "priority": 2},
+      {"pid": "P5", "arrival": 6, "burst": 2, "priority": 5}
+    ]
+  },
+  "memory": {
+    "reference_string": [7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1],
+    "frames": 3,
+    "max_frames": 7,
+    "partitions": [100, 500, 200, 300, 600],
+    "processes": [["P1", 212], ["P2", 417], ["P3", 112], ["P4", 426]],
+    "translation": {
+      "page_size": 1024,
+      "page_table": [5, 2, 7, null, 1],
+      "logical_addresses": [100, 1500, 2100, 3200, 4200, 9000],
+      "segment_table": [[1400, 1000], [6300, 400], [4300, 400], [3200, 1100]],
+      "segment_accesses": [[0, 500], [1, 399], [2, 400], [3, 1000], [5, 10]]
+    }
+  },
+  "disk": {
+    "requests": [98, 183, 37, 122, 14, 124, 65, 67],
+    "head": 53,
+    "size": 200,
+    "direction": "up"
+  },
+  "deadlock": {
+    "available": [3, 3, 2],
+    "allocation": [[0, 1, 0], [2, 0, 0], [3, 0, 2], [2, 1, 1], [0, 0, 2]],
+    "maximum": [[7, 5, 3], [3, 2, 2], [9, 0, 2], [2, 2, 2], [4, 3, 3]],
+    "requests": [
+      {"pid": 1, "request": [1, 0, 2]},
+      {"pid": 4, "request": [3, 3, 0]},
+      {"pid": 0, "request": [0, 2, 0]}
+    ]
+  },
+  "device": {
+    "requests": [
+      {"id": "R1", "device": "printer", "arrival": 0, "service": 8},
+      {"id": "R2", "device": "printer", "arrival": 1, "service": 2},
+      {"id": "R3", "device": "printer", "arrival": 2, "service": 5},
+      {"id": "R4", "device": "printer", "arrival": 3, "service": 1},
+      {"id": "R5", "device": "disk", "arrival": 0, "service": 4},
+      {"id": "R6", "device": "disk", "arrival": 1, "service": 6},
+      {"id": "R7", "device": "disk", "arrival": 2, "service": 2},
+      {"id": "R8", "device": "disk", "arrival": 9, "service": 3},
+      {"id": "R9", "device": "scanner", "arrival": 1, "service": 7},
+      {"id": "R10", "device": "scanner", "arrival": 4, "service": 3}
+    ]
+  }
+}

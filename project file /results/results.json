@@ -1,0 +1,2139 @@
+{
+  "cpu": {
+    "FCFS": {
+      "algorithm": "FCFS",
+      "avg_waiting": 11.0,
+      "avg_turnaround": 16.6,
+      "avg_response": 11.0,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1786,
+      "context_switches": 4,
+      "gantt": [
+        [
+          "P1",
+          0,
+          8
+        ],
+        [
+          "P2",
+          8,
+          12
+        ],
+        [
+          "P3",
+          12,
+          21
+        ],
+        [
+          "P4",
+          21,
+          26
+        ],
+        [
+          "P5",
+          26,
+          28
+        ]
+      ],
+      "per_process": {
+        "P1": {
+          "arrival": 0,
+          "burst": 8,
+          "completion": 8,
+          "turnaround": 8,
+          "waiting": 0,
+          "response": 0
+        },
+        "P2": {
+          "arrival": 1,
+          "burst": 4,
+          "completion": 12,
+          "turnaround": 11,
+          "waiting": 7,
+          "response": 7
+        },
+        "P3": {
+          "arrival": 2,
+          "burst": 9,
+          "completion": 21,
+          "turnaround": 19,
+          "waiting": 10,
+          "response": 10
+        },
+        "P4": {
+          "arrival": 3,
+          "burst": 5,
+          "completion": 26,
+          "turnaround": 23,
+          "waiting": 18,
+          "response": 18
+        },
+        "P5": {
+          "arrival": 6,
+          "burst": 2,
+          "completion": 28,
+          "turnaround": 22,
+          "waiting": 20,
+          "response": 20
+        }
+      }
+    },
+    "SJF": {
+      "algorithm": "SJF",
+      "avg_waiting": 7.8,
+      "avg_turnaround": 13.4,
+      "avg_response": 7.8,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1786,
+      "context_switches": 4,
+      "gantt": [
+        [
+          "P1",
+          0,
+          8
+        ],
+        [
+          "P5",
+          8,
+          10
+        ],
+        [
+          "P2",
+          10,
+          14
+        ],
+        [
+          "P4",
+          14,
+          19
+        ],
+        [
+          "P3",
+          19,
+          28
+        ]
+      ],
+      "per_process": {
+        "P1": {
+          "arrival": 0,
+          "burst": 8,
+          "completion": 8,
+          "turnaround": 8,
+          "waiting": 0,
+          "response": 0
+        },
+        "P2": {
+          "arrival": 1,
+          "burst": 4,
+          "completion": 14,
+          "turnaround": 13,
+          "waiting": 9,
+          "response": 9
+        },
+        "P3": {
+          "arrival": 2,
+          "burst": 9,
+          "completion": 28,
+          "turnaround": 26,
+          "waiting": 17,
+          "response": 17
+        },
+        "P4": {
+          "arrival": 3,
+          "burst": 5,
+          "completion": 19,
+          "turnaround": 16,
+          "waiting": 11,
+          "response": 11
+        },
+        "P5": {
+          "arrival": 6,
+          "burst": 2,
+          "completion": 10,
+          "turnaround": 4,
+          "waiting": 2,
+          "response": 2
+        }
+      }
+    },
+    "SRTF": {
+      "algorithm": "SRTF",
+      "avg_waiting": 6.4,
+      "avg_turnaround": 12.0,
+      "avg_response": 3.8,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1786,
+      "context_switches": 6,
+      "gantt": [
+        [
+          "P1",
+          0,
+          1
+        ],
+        [
+          "P2",
+          1,
+          5
+        ],
+        [
+          "P4",
+          5,
+          6
+        ],
+        [
+          "P5",
+          6,
+          8
+        ],
+        [
+          "P4",
+          8,
+          12
+        ],
+        [
+          "P1",
+          12,
+          19
+        ],
+        [
+          "P3",
+          19,
+          28
+        ]
+      ],
+      "per_process": {
+        "P1": {
+          "arrival": 0,
+          "burst": 8,
+          "completion": 19,
+          "turnaround": 19,
+          "waiting": 11,
+          "response": 0
+        },
+        "P2": {
+          "arrival": 1,
+          "burst": 4,
+          "completion": 5,
+          "turnaround": 4,
+          "waiting": 0,
+          "response": 0
+        },
+        "P3": {
+          "arrival": 2,
+          "burst": 9,
+          "completion": 28,
+          "turnaround": 26,
+          "waiting": 17,
+          "response": 17
+        },
+        "P4": {
+          "arrival": 3,
+          "burst": 5,
+          "completion": 12,
+          "turnaround": 9,
+          "waiting": 4,
+          "response": 2
+        },
+        "P5": {
+          "arrival": 6,
+          "burst": 2,
+          "completion": 8,
+          "turnaround": 2,
+          "waiting": 0,
+          "response": 0
+        }
+      }
+    },
+    "RR(q=3)": {
+      "algorithm": "RR(q=3)",
+      "avg_waiting": 14.2,
+      "avg_turnaround": 19.8,
+      "avg_response": 4.2,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1786,
+      "context_switches": 10,
+      "gantt": [
+        [
+          "P1",
+          0,
+          3
+        ],
+        [
+          "P2",
+          3,
+          6
+        ],
+        [
+          "P3",
+          6,
+          9
+        ],
+        [
+          "P4",
+          9,
+          12
+        ],
+        [
+          "P1",
+          12,
+          15
+        ],
+        [
+          "P5",
+          15,
+          17
+        ],
+        [
+          "P2",
+          17,
+          18
+        ],
+        [
+          "P3",
+          18,
+          21
+        ],
+        [
+          "P4",
+          21,
+          23
+        ],
+        [
+          "P1",
+          23,
+          25
+        ],
+        [
+          "P3",
+          25,
+          28
+        ]
+      ],
+      "per_process": {
+        "P1": {
+          "arrival": 0,
+          "burst": 8,
+          "completion": 25,
+          "turnaround": 25,
+          "waiting": 17,
+          "response": 0
+        },
+        "P2": {
+          "arrival": 1,
+          "burst": 4,
+          "completion": 18,
+          "turnaround": 17,
+          "waiting": 13,
+          "response": 2
+        },
+        "P3": {
+          "arrival": 2,
+          "burst": 9,
+          "completion": 28,
+          "turnaround": 26,
+          "waiting": 17,
+          "response": 4
+        },
+        "P4": {
+          "arrival": 3,
+          "burst": 5,
+          "completion": 23,
+          "turnaround": 20,
+          "waiting": 15,
+          "response": 6
+        },
+        "P5": {
+          "arrival": 6,
+          "burst": 2,
+          "completion": 17,
+          "turnaround": 11,
+          "waiting": 9,
+          "response": 9
+        }
+      },
+      "quantum": 3
+    },
+    "Priority": {
+      "algorithm": "Priority",
+      "avg_waiting": 10.2,
+      "avg_turnaround": 15.8,
+      "avg_response": 10.2,
+      "cpu_utilization": 100.0,
+      "throughput": 0.1786,
+      "context_switches": 4,
+      "gantt": [
+        [
+          "P1",
+          0,
+          8
+        ],
+        [
+          "P2",
+          8,
+          12
+        ],
+        [
+          "P4",
+          12,
+          17
+        ],
+        [
+          "P3",
+          17,
+          26
+        ],
+        [
+          "P5",
+          26,
+          28
+        ]
+      ],
+      "per_process": {
+        "P1": {
+          "arrival": 0,
+          "burst": 8,
+          "completion": 8,
+          "turnaround": 8,
+          "waiting": 0,
+          "response": 0
+        },
+        "P2": {
+          "arrival": 1,
+          "burst": 4,
+          "completion": 12,
+          "turnaround": 11,
+          "waiting": 7,
+          "response": 7
+        },
+        "P3": {
+          "arrival": 2,
+          "burst": 9,
+          "completion": 26,
+          "turnaround": 24,
+          "waiting": 15,
+          "response": 15
+        },
+        "P4": {
+          "arrival": 3,
+          "burst": 5,
+          "completion": 17,
+          "turnaround": 14,
+          "waiting": 9,
+          "response": 9
+        },
+        "P5": {
+          "arrival": 6,
+          "burst": 2,
+          "completion": 28,
+          "turnaround": 22,
+          "waiting": 20,
+          "response": 20
+        }
+      }
+    }
+  },
+  "memory": {
+    "page_replacement": {
+      "reference_string": [
+        7,
+        0,
+        1,
+        2,
+        0,
+        3,
+        0,
+        4,
+        2,
+        3,
+        0,
+        3,
+        2,
+        1,
+        2,
+        0,
+        1,
+        7,
+        0,
+        1
+      ],
+      "frames": 3,
+      "FIFO": {
+        "algorithm": "FIFO",
+        "frames": 3,
+        "faults": 15,
+        "hits": 5,
+        "fault_rate": 0.75,
+        "hit_ratio": 0.25,
+        "trace": [
+          {
+            "page": 7,
+            "frames": [
+              7
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              7,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 1,
+            "frames": [
+              7,
+              0,
+              1
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": false
+          },
+          {
+            "page": 3,
+            "frames": [
+              1,
+              2,
+              3
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 4,
+            "frames": [
+              3,
+              0,
+              4
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              0,
+              4,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 3,
+            "frames": [
+              4,
+              2,
+              3
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 3,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": false
+          },
+          {
+            "page": 2,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              3,
+              0,
+              1
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": false
+          },
+          {
+            "page": 7,
+            "frames": [
+              1,
+              2,
+              7
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              7,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 1,
+            "frames": [
+              7,
+              0,
+              1
+            ],
+            "fault": true
+          }
+        ]
+      },
+      "LRU": {
+        "algorithm": "LRU",
+        "frames": 3,
+        "faults": 12,
+        "hits": 8,
+        "fault_rate": 0.6,
+        "hit_ratio": 0.4,
+        "trace": [
+          {
+            "page": 7,
+            "frames": [
+              7
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              7,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 1,
+            "frames": [
+              7,
+              0,
+              1
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              1,
+              2,
+              0
+            ],
+            "fault": false
+          },
+          {
+            "page": 3,
+            "frames": [
+              2,
+              0,
+              3
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": false
+          },
+          {
+            "page": 4,
+            "frames": [
+              3,
+              0,
+              4
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              0,
+              4,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 3,
+            "frames": [
+              4,
+              2,
+              3
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 3,
+            "frames": [
+              2,
+              0,
+              3
+            ],
+            "fault": false
+          },
+          {
+            "page": 2,
+            "frames": [
+              0,
+              3,
+              2
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              3,
+              2,
+              1
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              3,
+              1,
+              2
+            ],
+            "fault": false
+          },
+          {
+            "page": 0,
+            "frames": [
+              1,
+              2,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 1,
+            "frames": [
+              2,
+              0,
+              1
+            ],
+            "fault": false
+          },
+          {
+            "page": 7,
+            "frames": [
+              0,
+              1,
+              7
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              1,
+              7,
+              0
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              7,
+              0,
+              1
+            ],
+            "fault": false
+          }
+        ]
+      },
+      "OPT": {
+        "algorithm": "OPT",
+        "frames": 3,
+        "faults": 9,
+        "hits": 11,
+        "fault_rate": 0.45,
+        "hit_ratio": 0.55,
+        "trace": [
+          {
+            "page": 7,
+            "frames": [
+              7
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              7,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 1,
+            "frames": [
+              7,
+              0,
+              1
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": false
+          },
+          {
+            "page": 3,
+            "frames": [
+              0,
+              2,
+              3
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              0,
+              2,
+              3
+            ],
+            "fault": false
+          },
+          {
+            "page": 4,
+            "frames": [
+              2,
+              3,
+              4
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              2,
+              3,
+              4
+            ],
+            "fault": false
+          },
+          {
+            "page": 3,
+            "frames": [
+              2,
+              3,
+              4
+            ],
+            "fault": false
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 3,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": false
+          },
+          {
+            "page": 2,
+            "frames": [
+              2,
+              3,
+              0
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              2,
+              0,
+              1
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              2,
+              0,
+              1
+            ],
+            "fault": false
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              0,
+              1
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              2,
+              0,
+              1
+            ],
+            "fault": false
+          },
+          {
+            "page": 7,
+            "frames": [
+              0,
+              1,
+              7
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              0,
+              1,
+              7
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              0,
+              1,
+              7
+            ],
+            "fault": false
+          }
+        ]
+      },
+      "Clock": {
+        "algorithm": "Clock",
+        "frames": 3,
+        "faults": 14,
+        "hits": 6,
+        "fault_rate": 0.7,
+        "hit_ratio": 0.3,
+        "trace": [
+          {
+            "page": 7,
+            "frames": [
+              7
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              7,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 1,
+            "frames": [
+              7,
+              0,
+              1
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              2,
+              0,
+              1
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              0,
+              1
+            ],
+            "fault": false
+          },
+          {
+            "page": 3,
+            "frames": [
+              2,
+              0,
+              3
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              2,
+              0,
+              3
+            ],
+            "fault": false
+          },
+          {
+            "page": 4,
+            "frames": [
+              4,
+              0,
+              3
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              4,
+              2,
+              3
+            ],
+            "fault": true
+          },
+          {
+            "page": 3,
+            "frames": [
+              4,
+              2,
+              3
+            ],
+            "fault": false
+          },
+          {
+            "page": 0,
+            "frames": [
+              4,
+              2,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 3,
+            "frames": [
+              3,
+              2,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              3,
+              2,
+              0
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              3,
+              1,
+              0
+            ],
+            "fault": true
+          },
+          {
+            "page": 2,
+            "frames": [
+              3,
+              1,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 1,
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fault": false
+          },
+          {
+            "page": 7,
+            "frames": [
+              0,
+              7,
+              2
+            ],
+            "fault": true
+          },
+          {
+            "page": 0,
+            "frames": [
+              0,
+              7,
+              2
+            ],
+            "fault": false
+          },
+          {
+            "page": 1,
+            "frames": [
+              0,
+              7,
+              1
+            ],
+            "fault": true
+          }
+        ]
+      },
+      "frame_sweep": {
+        "frames": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "FIFO": [
+          20,
+          15,
+          15,
+          10,
+          9,
+          6,
+          6
+        ],
+        "LRU": [
+          20,
+          17,
+          12,
+          8,
+          7,
+          6,
+          6
+        ],
+        "OPT": [
+          20,
+          13,
+          9,
+          8,
+          7,
+          6,
+          6
+        ],
+        "Clock": [
+          20,
+          15,
+          14,
+          9,
+          9,
+          6,
+          6
+        ]
+      },
+      "belady_anomaly": []
+    },
+    "allocation": {
+      "first_fit": {
+        "strategy": "first_fit",
+        "placement": [
+          {
+            "process": "P1",
+            "size": 212,
+            "block": 1,
+            "block_size": 500,
+            "internal_fragmentation": 288
+          },
+          {
+            "process": "P2",
+            "size": 417,
+            "block": 4,
+            "block_size": 600,
+            "internal_fragmentation": 183
+          },
+          {
+            "process": "P3",
+            "size": 112,
+            "block": 2,
+            "block_size": 200,
+            "internal_fragmentation": 88
+          }
+        ],
+        "unallocated": [
+          "P4"
+        ],
+        "total_memory": 1700,
+        "allocated": 741,
+        "internal_fragmentation": 559,
+        "free_unused_blocks": 400,
+        "utilization_pct": 43.59
+      },
+      "best_fit": {
+        "strategy": "best_fit",
+        "placement": [
+          {
+            "process": "P1",
+            "size": 212,
+            "block": 3,
+            "block_size": 300,
+            "internal_fragmentation": 88
+          },
+          {
+            "process": "P2",
+            "size": 417,
+            "block": 1,
+            "block_size": 500,
+            "internal_fragmentation": 83
+          },
+          {
+            "process": "P3",
+            "size": 112,
+            "block": 2,
+            "block_size": 200,
+            "internal_fragmentation": 88
+          },
+          {
+            "process": "P4",
+            "size": 426,
+            "block": 4,
+            "block_size": 600,
+            "internal_fragmentation": 174
+          }
+        ],
+        "unallocated": [],
+        "total_memory": 1700,
+        "allocated": 1167,
+        "internal_fragmentation": 433,
+        "free_unused_blocks": 100,
+        "utilization_pct": 68.65
+      },
+      "worst_fit": {
+        "strategy": "worst_fit",
+        "placement": [
+          {
+            "process": "P1",
+            "size": 212,
+            "block": 4,
+            "block_size": 600,
+            "internal_fragmentation": 388
+          },
+          {
+            "process": "P2",
+            "size": 417,
+            "block": 1,
+            "block_size": 500,
+            "internal_fragmentation": 83
+          },
+          {
+            "process": "P3",
+            "size": 112,
+            "block": 3,
+            "block_size": 300,
+            "internal_fragmentation": 188
+          }
+        ],
+        "unallocated": [
+          "P4"
+        ],
+        "total_memory": 1700,
+        "allocated": 741,
+        "internal_fragmentation": 659,
+        "free_unused_blocks": 300,
+        "utilization_pct": 43.59
+      },
+      "next_fit": {
+        "strategy": "next_fit",
+        "placement": [
+          {
+            "process": "P1",
+            "size": 212,
+            "block": 1,
+            "block_size": 500,
+            "internal_fragmentation": 288
+          },
+          {
+            "process": "P2",
+            "size": 417,
+            "block": 4,
+            "block_size": 600,
+            "internal_fragmentation": 183
+          },
+          {
+            "process": "P3",
+            "size": 112,
+            "block": 2,
+            "block_size": 200,
+            "internal_fragmentation": 88
+          }
+        ],
+        "unallocated": [
+          "P4"
+        ],
+        "total_memory": 1700,
+        "allocated": 741,
+        "internal_fragmentation": 559,
+        "free_unused_blocks": 400,
+        "utilization_pct": 43.59
+      }
+    },
+    "translation": {
+      "paging": [
+        {
+          "logical": 100,
+          "page": 0,
+          "offset": 100,
+          "physical": 5220,
+          "status": "ok"
+        },
+        {
+          "logical": 1500,
+          "page": 1,
+          "offset": 476,
+          "physical": 2524,
+          "status": "ok"
+        },
+        {
+          "logical": 2100,
+          "page": 2,
+          "offset": 52,
+          "physical": 7220,
+          "status": "ok"
+        },
+        {
+          "logical": 3200,
+          "page": 3,
+          "offset": 128,
+          "physical": null,
+          "status": "PAGE FAULT (page 3 not in memory)"
+        },
+        {
+          "logical": 4200,
+          "page": 4,
+          "offset": 104,
+          "physical": 1128,
+          "status": "ok"
+        },
+        {
+          "logical": 9000,
+          "page": 8,
+          "offset": 808,
+          "physical": null,
+          "status": "PAGE FAULT (page 8 not in memory)"
+        }
+      ],
+      "segmentation": [
+        {
+          "segment": 0,
+          "offset": 500,
+          "physical": 1900,
+          "status": "ok"
+        },
+        {
+          "segment": 1,
+          "offset": 399,
+          "physical": 6699,
+          "status": "ok"
+        },
+        {
+          "segment": 2,
+          "offset": 400,
+          "physical": null,
+          "status": "SEGFAULT (offset 400 exceeds limit 400 of segment 2)"
+        },
+        {
+          "segment": 3,
+          "offset": 1000,
+          "physical": 4200,
+          "status": "ok"
+        },
+        {
+          "segment": 5,
+          "offset": 10,
+          "physical": null,
+          "status": "SEGFAULT (invalid segment 5)"
+        }
+      ],
+      "page_size": 1024,
+      "page_table": [
+        5,
+        2,
+        7,
+        null,
+        1
+      ],
+      "segment_table": [
+        [
+          1400,
+          1000
+        ],
+        [
+          6300,
+          400
+        ],
+        [
+          4300,
+          400
+        ],
+        [
+          3200,
+          1100
+        ]
+      ]
+    }
+  },
+  "disk": {
+    "FCFS": {
+      "algorithm": "FCFS",
+      "head_start": 53,
+      "order": [
+        98,
+        183,
+        37,
+        122,
+        14,
+        124,
+        65,
+        67
+      ],
+      "path": [
+        98,
+        183,
+        37,
+        122,
+        14,
+        124,
+        65,
+        67
+      ],
+      "total_movement": 640,
+      "avg_seek": 80.0
+    },
+    "SSTF": {
+      "algorithm": "SSTF",
+      "head_start": 53,
+      "order": [
+        65,
+        67,
+        37,
+        14,
+        98,
+        122,
+        124,
+        183
+      ],
+      "path": [
+        65,
+        67,
+        37,
+        14,
+        98,
+        122,
+        124,
+        183
+      ],
+      "total_movement": 236,
+      "avg_seek": 29.5
+    },
+    "SCAN": {
+      "algorithm": "SCAN",
+      "head_start": 53,
+      "order": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        37,
+        14
+      ],
+      "path": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        199,
+        37,
+        14
+      ],
+      "total_movement": 331,
+      "avg_seek": 41.38
+    },
+    "C-SCAN": {
+      "algorithm": "C-SCAN",
+      "head_start": 53,
+      "order": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        14,
+        37
+      ],
+      "path": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        199,
+        0,
+        14,
+        37
+      ],
+      "total_movement": 382,
+      "avg_seek": 47.75
+    },
+    "LOOK": {
+      "algorithm": "LOOK",
+      "head_start": 53,
+      "order": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        37,
+        14
+      ],
+      "path": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        37,
+        14
+      ],
+      "total_movement": 299,
+      "avg_seek": 37.38
+    },
+    "C-LOOK": {
+      "algorithm": "C-LOOK",
+      "head_start": 53,
+      "order": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        14,
+        37
+      ],
+      "path": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        14,
+        37
+      ],
+      "total_movement": 322,
+      "avg_seek": 40.25
+    }
+  },
+  "deadlock": {
+    "safety": {
+      "safe": true,
+      "safe_sequence": [
+        "P1",
+        "P3",
+        "P4",
+        "P0",
+        "P2"
+      ],
+      "need": [
+        [
+          7,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "steps": [
+        {
+          "process": "P1",
+          "work_before": [
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "process": "P3",
+          "work_before": [
+            5,
+            3,
+            2
+          ]
+        },
+        {
+          "process": "P4",
+          "work_before": [
+            7,
+            4,
+            3
+          ]
+        },
+        {
+          "process": "P0",
+          "work_before": [
+            7,
+            4,
+            5
+          ]
+        },
+        {
+          "process": "P2",
+          "work_before": [
+            7,
+            5,
+            5
+          ]
+        }
+      ],
+      "stuck": []
+    },
+    "requests": [
+      {
+        "process": "P1",
+        "request": [
+          1,
+          0,
+          2
+        ],
+        "granted": true,
+        "reason": "state remains safe",
+        "safe_sequence": [
+          "P1",
+          "P3",
+          "P4",
+          "P0",
+          "P2"
+        ]
+      },
+      {
+        "process": "P4",
+        "request": [
+          3,
+          3,
+          0
+        ],
+        "granted": false,
+        "reason": "granting would leave the system in an UNSAFE state"
+      },
+      {
+        "process": "P0",
+        "request": [
+          0,
+          2,
+          0
+        ],
+        "granted": true,
+        "reason": "state remains safe",
+        "safe_sequence": [
+          "P3",
+          "P1",
+          "P2",
+          "P0",
+          "P4"
+        ]
+      }
+    ],
+    "config": {
+      "available": [
+        3,
+        3,
+        2
+      ],
+      "allocation": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "maximum": [
+        [
+          7,
+          5,
+          3
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          9,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  "device": {
+    "fifo": {
+      "policy": "fifo",
+      "devices": {
+        "disk": {
+          "requests": 4,
+          "utilization_pct": 100.0,
+          "avg_wait": 3.5,
+          "avg_turnaround": 7.25,
+          "max_queue_length": 2,
+          "throughput": 0.2667
+        },
+        "printer": {
+          "requests": 4,
+          "utilization_pct": 100.0,
+          "avg_wait": 6.75,
+          "avg_turnaround": 10.75,
+          "max_queue_length": 3,
+          "throughput": 0.25
+        },
+        "scanner": {
+          "requests": 2,
+          "utilization_pct": 100.0,
+          "avg_wait": 2.0,
+          "avg_turnaround": 7.0,
+          "max_queue_length": 1,
+          "throughput": 0.2
+        }
+      },
+      "overall_avg_wait": 4.5,
+      "overall_avg_turnaround": 8.6,
+      "completed": [
+        {
+          "id": "R5",
+          "device": "disk",
+          "arrival": 0,
+          "service": 4,
+          "start": 0,
+          "end": 4,
+          "wait": 0,
+          "turnaround": 4
+        },
+        {
+          "id": "R1",
+          "device": "printer",
+          "arrival": 0,
+          "service": 8,
+          "start": 0,
+          "end": 8,
+          "wait": 0,
+          "turnaround": 8
+        },
+        {
+          "id": "R9",
+          "device": "scanner",
+          "arrival": 1,
+          "service": 7,
+          "start": 1,
+          "end": 8,
+          "wait": 0,
+          "turnaround": 7
+        },
+        {
+          "id": "R2",
+          "device": "printer",
+          "arrival": 1,
+          "service": 2,
+          "start": 8,
+          "end": 10,
+          "wait": 7,
+          "turnaround": 9
+        },
+        {
+          "id": "R6",
+          "device": "disk",
+          "arrival": 1,
+          "service": 6,
+          "start": 4,
+          "end": 10,
+          "wait": 3,
+          "turnaround": 9
+        },
+        {
+          "id": "R10",
+          "device": "scanner",
+          "arrival": 4,
+          "service": 3,
+          "start": 8,
+          "end": 11,
+          "wait": 4,
+          "turnaround": 7
+        },
+        {
+          "id": "R7",
+          "device": "disk",
+          "arrival": 2,
+          "service": 2,
+          "start": 10,
+          "end": 12,
+          "wait": 8,
+          "turnaround": 10
+        },
+        {
+          "id": "R3",
+          "device": "printer",
+          "arrival": 2,
+          "service": 5,
+          "start": 10,
+          "end": 15,
+          "wait": 8,
+          "turnaround": 13
+        },
+        {
+          "id": "R8",
+          "device": "disk",
+          "arrival": 9,
+          "service": 3,
+          "start": 12,
+          "end": 15,
+          "wait": 3,
+          "turnaround": 6
+        },
+        {
+          "id": "R4",
+          "device": "printer",
+          "arrival": 3,
+          "service": 1,
+          "start": 15,
+          "end": 16,
+          "wait": 12,
+          "turnaround": 13
+        }
+      ]
+    },
+    "sjf": {
+      "policy": "sjf",
+      "devices": {
+        "disk": {
+          "requests": 4,
+          "utilization_pct": 100.0,
+          "avg_wait": 2.5,
+          "avg_turnaround": 6.25,
+          "max_queue_length": 2,
+          "throughput": 0.2667
+        },
+        "printer": {
+          "requests": 4,
+          "utilization_pct": 100.0,
+          "avg_wait": 5.5,
+          "avg_turnaround": 9.5,
+          "max_queue_length": 3,
+          "throughput": 0.25
+        },
+        "scanner": {
+          "requests": 2,
+          "utilization_pct": 100.0,
+          "avg_wait": 2.0,
+          "avg_turnaround": 7.0,
+          "max_queue_length": 1,
+          "throughput": 0.2
+        }
+      },
+      "overall_avg_wait": 3.6,
+      "overall_avg_turnaround": 7.7,
+      "completed": [
+        {
+          "id": "R5",
+          "device": "disk",
+          "arrival": 0,
+          "service": 4,
+          "start": 0,
+          "end": 4,
+          "wait": 0,
+          "turnaround": 4
+        },
+        {
+          "id": "R7",
+          "device": "disk",
+          "arrival": 2,
+          "service": 2,
+          "start": 4,
+          "end": 6,
+          "wait": 2,
+          "turnaround": 4
+        },
+        {
+          "id": "R1",
+          "device": "printer",
+          "arrival": 0,
+          "service": 8,
+          "start": 0,
+          "end": 8,
+          "wait": 0,
+          "turnaround": 8
+        },
+        {
+          "id": "R9",
+          "device": "scanner",
+          "arrival": 1,
+          "service": 7,
+          "start": 1,
+          "end": 8,
+          "wait": 0,
+          "turnaround": 7
+        },
+        {
+          "id": "R4",
+          "device": "printer",
+          "arrival": 3,
+          "service": 1,
+          "start": 8,
+          "end": 9,
+          "wait": 5,
+          "turnaround": 6
+        },
+        {
+          "id": "R10",
+          "device": "scanner",
+          "arrival": 4,
+          "service": 3,
+          "start": 8,
+          "end": 11,
+          "wait": 4,
+          "turnaround": 7
+        },
+        {
+          "id": "R2",
+          "device": "printer",
+          "arrival": 1,
+          "service": 2,
+          "start": 9,
+          "end": 11,
+          "wait": 8,
+          "turnaround": 10
+        },
+        {
+          "id": "R6",
+          "device": "disk",
+          "arrival": 1,
+          "service": 6,
+          "start": 6,
+          "end": 12,
+          "wait": 5,
+          "turnaround": 11
+        },
+        {
+          "id": "R8",
+          "device": "disk",
+          "arrival": 9,
+          "service": 3,
+          "start": 12,
+          "end": 15,
+          "wait": 3,
+          "turnaround": 6
+        },
+        {
+          "id": "R3",
+          "device": "printer",
+          "arrival": 2,
+          "service": 5,
+          "start": 11,
+          "end": 16,
+          "wait": 9,
+          "turnaround": 14
+        }
+      ]
+    }
+  },
+  "system": {
+    "os": "Darwin",
+    "kernel": "25.2.0",
+    "arch": "arm64",
+    "page_size_bytes": "16384",
+    "cpus": "10",
+    "mem_total_mb": "16384",
+    "mem_available_mb": "unknown",
+    "swap_total_mb": "unknown",
+    "disk_total_mb": "233752",
+    "disk_used_mb": "11701",
+    "load_avg": "1.42 1.77 2.41",
+    "running_processes": "708",
+    "collected_at": "2026-11-30T20:15:21Z",
+    "source": "bash"
+  }
+}

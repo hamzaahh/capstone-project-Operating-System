@@ -1,0 +1,5 @@
+Strategy,Placed,Unallocated,Internal frag,Utilization %
+first_fit,3,P4,559,43.59
+best_fit,4,-,433,68.65
+worst_fit,3,P4,659,43.59
+next_fit,3,P4,559,43.59

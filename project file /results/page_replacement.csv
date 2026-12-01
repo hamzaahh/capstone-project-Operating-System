@@ -1,0 +1,5 @@
+Algorithm,Faults,Hits,Hit ratio
+FIFO,15,5,0.25
+LRU,12,8,0.4
+OPT,9,11,0.55
+Clock,14,6,0.3

@@ -3,7 +3,7 @@
 **An integrated Python + Bash application that simulates the major resource-management functions of an operating system and presents clear analytical results.**
 
 *Capstone project - Operating Systems*
-*Author: Anish Tanwar - Roll No. 2401010244*
+*Author: Hamza Yusuf - Roll No. 2401010305*
 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue) ![Bash](https://img.shields.io/badge/bash-scripts-green) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
